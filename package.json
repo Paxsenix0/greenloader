@@ -1,0 +1,53 @@
+{
+  "name": "greenloader",
+  "version": "1.1.2",
+  "description": "Spotify downloader with small customization.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "greenloader": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "spotify",
+    "downloader",
+    "music",
+    "apple-music",
+    "metadata",
+    "m4a",
+    "aac",
+    "widevine",
+    "drm"
+  ],
+  "author": "paxsenix0",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paxsenix0/greenloader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paxsenix0/greenloader/issues"
+  },
+  "homepage": "https://github.com/paxsenix0/greenloader#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "undici": "^6.21.3",
+    "@spdl/widevine": "^0.3.1"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {
+    "@bufbuild/buf": "^1.35.1"
+  },
+  "files": [
+    "index.js",
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ]
+}
